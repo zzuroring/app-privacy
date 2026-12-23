@@ -17,7 +17,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">PhotoNogram &middot; Last updated: November 1, 2026</p>
+<p class="meta">PhotoNogram &middot; Last updated: December 23, 2026</p>
 
 <p>This Privacy Policy explains how the <strong>PhotoNogram</strong> app ("the app") handles
 information. The app is a nonogram (picture logic) puzzle game with built-in puzzles and puzzles you
@@ -31,19 +31,28 @@ The photo is never uploaded, and <strong>the original photo is not kept</strong>
 only the pixel picture, its puzzles and the name of the work.</p>
 
 <h2>Information the app collects</h2>
-<p>There is no account and no sign-up, and <strong>the developer never receives your photos, the
-pixel pictures and puzzles made from them, your coins, records, quests, achievements or
+<p>There is no account of our own and no sign-up, and <strong>the developer never receives your photos,
+the pixel pictures and puzzles made from them, your gold, records, quests, achievements or
 settings</strong>. They are created on your device and stored there.</p>
-<p><strong>Android backup.</strong> If Android's backup is turned on, your game data and your photo
-album (the pixel pictures, puzzles and names above) are included in the backup held in your own
-Google account, and they move with a device-to-device transfer, so they come back when you set up a new
-phone. Original photos are not part of it, because the app does not keep them. You control that backup
-from your device's settings. It does not reach the developer.</p>
+<p>This data can leave your device in two ways, and neither sends it to the developer:</p>
+<ul>
+  <li><strong>Play Games backup (optional, off by default).</strong> If you turn on <em>Back up with Play Games</em> in Settings, the
+      app signs in to Google Play Games and stores a copy of your game data there, so you can restore it on another device: your gold,
+      themes, records, quest, achievement and attendance progress, puzzles in progress, the app's settings, and your photo album (the
+      pixel pictures, puzzles and names above, never the original photos). Google Play Games services also receives your Play Games
+      player ID, gamer name and avatar, and collects its own analytics and diagnostics data. Google handles this under its privacy
+      policy. The whole game plays without it.</li>
+  <li><strong>Android backup.</strong> If Android's backup is turned on, your game data and your photo album are included in the backup
+      held in your own Google account, and they move with a device-to-device transfer, so they come back when you set up a new phone.
+      Original photos are not part of it, because the app does not keep them. You control that backup from your device's settings.</li>
+</ul>
+<p>Google's SDKs in the app (Play Games services and the Mobile Ads SDK below) send the data they collect encrypted in transit (HTTPS or
+TLS).</p>
 
 <h2>Advertising</h2>
 <p>The app displays a banner advertisement and offers optional rewarded ads, which you may choose to
-watch to make a photo puzzle when your coins fall short, to add album slots, to double the coins
-from a cleared puzzle, to get a hint when your coins fall short, to get your lives back after a game over,
+watch to make a photo puzzle when your gold falls short, to add album slots, to double the gold
+from a cleared puzzle, to get a hint when your gold falls short, to get your lives back after a game over,
 or to complete an ad quest. Ads are served by <strong>Google AdMob</strong>. Google's Mobile Ads SDK collects certain
 data automatically for advertising, analytics and fraud prevention, such as device identifiers
 (including the advertising ID), the IP address and the approximate (non-precise) location it
@@ -64,30 +73,42 @@ sites or apps that use our services</a>. Google's own privacy policy is availabl
 <p>The app may show Google Play's rating dialog. What you enter there goes to Google Play under
 Google's policies, not to the developer.</p>
 
-<h2>Crash reports and analytics</h2>
-<p>The app sends no crash reports and no analytics of its own.</p>
+<h2>Crash reports</h2>
+<p>The app uses <strong>Firebase Crashlytics</strong> (a Google service) to send a crash report when the app stops unexpectedly. A report
+contains technical details: where in the app's code the failure happened and the error message, the app's state at that moment, the
+device model, the operating system version, the app version, and installation identifiers created by Firebase. To count how many users a
+crash affects, Firebase also records when the app starts a session, with app and device information. The app also sends a report of the
+same kind, without stopping, when saved data on your device cannot be read: your game progress, your records, or a work in your photo
+album. That report says which of these it was, how far reading got and the kind of error, the size of the unreadable data, its format
+version, how many works were affected, and whether Play Games backup is turned on and linked. It does not contain the data itself: no
+photo, picture, puzzle, name, gold balance or record, and no Play Games account identifier. The developer reads these reports in the
+Firebase console to fix bugs; Google processes them under its <a href="https://policies.google.com/privacy">privacy policy</a>. Reports
+are sent encrypted in transit, and Firebase keeps crash data for 90 days before starting to remove it
+(<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>).</p>
 
 <h2>Internet permission</h2>
-<p>The app uses an internet connection only to load advertisements and for Google Play's rating
-dialog. Playing, making puzzles from photos and saving work fully offline.</p>
+<p>The app uses an internet connection to load advertisements, for Google Play's rating dialog, to send crash reports and session
+information and, only if you turn it on, to back up and restore your progress with Play Games. Playing, making puzzles from photos and
+saving work fully offline.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under the age of 13 and does not knowingly collect personal
 information from children.</p>
 
 <h2>Data sharing and selling</h2>
-<p>The developer operates no server, receives no data from the app and does not sell any data. The
-Mobile Ads SDK sends data from your device to Google, which processes it as described above under its
-own policies.</p>
+<p>The developer operates no server and does not sell any data. Apart from the crash reports described above, the developer does not
+receive data from the app. The Mobile Ads SDK, Firebase Crashlytics and, if you turn on Play Games backup, the Play Games services SDK
+send data from your device to Google, which processes it as described above under its own policies.</p>
 
 <h2>Deleting your data</h2>
-<p>There is no account to delete. You can delete a work from your photo album in the app at any time.
-Clearing the app's data or uninstalling the app removes all of its data from your device. If Android
-backup included the data, that copy is part of your device backup in your own Google account; using
-Delete all data in the Google Account dashboard deletes all device and WhatsApp backup data for that
-Google account, not just this app's data
-(<a href="https://support.google.com/android/answer/2819582?hl=en">Google's instructions</a>). Step by step:
-<a href="delete-data/">Account and Data Deletion</a>.</p>
+<p>There is no account of ours to delete. You can delete a work from your photo album in the app at any time. If you turned on Play Games
+backup, <em>Settings</em> &rarr; <em>Delete backup and turn off</em> &rarr; <em>Delete all</em> deletes the Play Games copy together with
+the data on your device, once you are signed in to the Play Games account that holds the backup; you can also delete the copy from your
+Play Games profile without the app. Clearing the app's data or uninstalling the app removes all of its data from your device, but leaves
+any Play Games copy in place. If Android backup included the data, that copy is part of your device backup in your own Google account;
+using <em>Delete all data</em> in the Google Account dashboard deletes all device and WhatsApp backup data for that Google account, not
+just this app's data (<a href="https://support.google.com/android/answer/2819582?hl=en">Google's instructions</a>). Crash reports already
+sent are kept by Firebase as described in "Crash reports" above. Step by step: <a href="delete-data/">Account and Data Deletion</a>.</p>
 
 <h2>Changes to this policy</h2>
 <p>This policy may be updated from time to time. Any changes will be posted on this page with an
@@ -101,7 +122,7 @@ updated "Last updated" date.</p>
 <div lang="ko">
 
 <h1>개인정보처리방침</h1>
-<p class="meta">포토노그램 &middot; 최종 수정일: 2026년 11월 1일</p>
+<p class="meta">포토노그램 &middot; 최종 수정일: 2026년 12월 23일</p>
 
 <p>본 개인정보처리방침은 <strong>포토노그램</strong>(PhotoNogram) 앱("본 앱")이 정보를 어떻게
 처리하는지 설명합니다. 본 앱은 기본 제공 퍼즐과 사용자가 직접 고른 사진으로 만든 퍼즐을 푸는 네모로직(노노그램)
@@ -114,16 +135,24 @@ updated "Last updated" date.</p>
 <strong>원본 사진은 보관하지 않습니다</strong>. 본 앱이 저장하는 것은 픽셀 그림, 그 퍼즐, 작품 이름뿐입니다.</p>
 
 <h2>앱이 수집하는 정보</h2>
-<p>본 앱에는 계정과 가입 절차가 없으며, <strong>개발자는 사용자의 사진, 사진으로 만든 픽셀 그림과 퍼즐,
-코인, 기록, 퀘스트, 업적, 설정을 받지 않습니다</strong>. 이 데이터는 사용자가 기기에서 만들고 기기에 저장됩니다.</p>
-<p><strong>Android 백업.</strong> Android 백업을 켜 두었다면 게임 데이터와 사진 앨범(위의 픽셀 그림, 퍼즐,
-작품 이름)이 사용자 본인의 Google 계정에 보관되는 백업에 포함되고, 기기 간 이전에도 함께 옮겨져 새 휴대폰을
-설정할 때 그대로 돌아옵니다. 본 앱은 원본 사진을 보관하지 않으므로 원본 사진은 백업에 들어가지 않습니다. 이 백업은
-기기 설정에서 사용자가 직접 관리하며, 개발자에게 전달되지 않습니다.</p>
+<p>본 앱에는 자체 계정과 가입 절차가 없으며, <strong>개발자는 사용자의 사진, 사진으로 만든 픽셀 그림과 퍼즐, 골드, 기록, 퀘스트, 업적,
+설정을 받지 않습니다</strong>. 이 데이터는 사용자가 기기에서 만들고 기기에 저장됩니다.</p>
+<p>이 데이터가 기기 밖으로 나가는 경우는 두 가지이며, 어느 쪽도 개발자에게 전달되지 않습니다.</p>
+<ul>
+  <li><strong>Play 게임즈 백업(선택 사항, 기본값은 꺼짐).</strong> 설정에서 <em>Play 게임즈로 백업</em>을 켜면 앱이 Google Play 게임즈에
+      로그인하고, 게임 데이터의 사본을 그곳에 보관하여 다른 기기에서 복원할 수 있게 합니다. 사본에는 골드, 테마, 기록, 퀘스트·업적·출석 진행
+      상황, 진행 중인 퍼즐, 앱 설정, 사진 앨범(위의 픽셀 그림, 퍼즐, 작품 이름이며 원본 사진은 포함되지 않습니다)이 담깁니다. 이때 Google
+      Play 게임즈 서비스는 사용자의 Play 게임즈 플레이어 ID, 게이머 이름, 아바타도 받으며, 자체 분석 및 진단 데이터를 수집합니다. Google은
+      이 데이터를 자체 개인정보처리방침에 따라 처리합니다. 백업을 켜지 않아도 게임의 모든 기능을 즐길 수 있습니다.</li>
+  <li><strong>Android 백업.</strong> Android 백업을 켜 두었다면 게임 데이터와 사진 앨범이 사용자 본인의 Google 계정에 보관되는 백업에 포함되고,
+      기기 간 이전에도 함께 옮겨져 새 휴대폰을 설정할 때 그대로 돌아옵니다. 본 앱은 원본 사진을 보관하지 않으므로 원본 사진은 백업에 들어가지
+      않습니다. 이 백업은 기기 설정에서 사용자가 직접 관리합니다.</li>
+</ul>
+<p>앱에 포함된 Google SDK(Play 게임즈 서비스와 아래의 모바일 광고 SDK)는 수집한 데이터를 전송 중에 암호화(HTTPS 또는 TLS)하여 보냅니다.</p>
 
 <h2>광고</h2>
 <p>본 앱은 배너 광고를 표시하며, 선택적으로 보상형 광고를 제공합니다. 사용자는 원하는 경우 보상형 광고를 시청하여
-코인이 모자랄 때 사진 퍼즐을 만들거나, 앨범 칸을 늘리거나, 퍼즐을 깨고 받은 코인을 2배로 받거나, 코인이 모자랄 때
+골드가 모자랄 때 사진 퍼즐을 만들거나, 앨범 칸을 늘리거나, 퍼즐을 깨고 받은 골드를 2배로 받거나, 골드가 모자랄 때
 힌트를 쓰거나, 게임 오버 뒤 목숨을 되찾거나, 광고 퀘스트를 완료할 수 있습니다. 광고는 <strong>Google AdMob</strong>이
 제공합니다. Google 모바일 광고 SDK는 광고, 분석, 부정 행위 방지를 위해 Google 정책에 따라 기기 식별자(광고 ID
 포함), IP 주소와 그로 추정되는 대략적인(정밀하지 않은) 위치, 앱·광고와의 상호작용, 진단 정보 등 일부 데이터를
@@ -141,27 +170,37 @@ updated "Last updated" date.</p>
 <p>본 앱은 Google Play의 평가 창을 표시할 수 있습니다. 그 창에 입력한 내용은 개발자가 아니라 Google Play로
 전달되며, Google의 정책에 따라 처리됩니다.</p>
 
-<h2>충돌 보고와 분석</h2>
-<p>본 앱은 자체적인 충돌 보고서나 분석 데이터를 보내지 않습니다.</p>
+<h2>충돌 보고서</h2>
+<p>본 앱은 <strong>Firebase Crashlytics</strong>(Google 서비스)를 사용하여, 앱이 예기치 않게 종료되면 충돌 보고서를 보냅니다. 보고서에는
+기술 정보가 담깁니다: 앱 코드의 어느 지점에서 실패했는지와 오류 메시지, 그 순간의 앱 상태, 기기 모델, 운영체제 버전, 앱 버전, Firebase가
+만드는 설치 식별자입니다. 충돌이 몇 명의 사용자에게 영향을 주는지 세기 위해, Firebase는 앱이 세션을 시작한 시각도 앱·기기 정보와 함께
+기록합니다. 또한 기기에 저장된 데이터(게임 진행, 기록, 사진 앨범의 작품)를 읽을 수 없을 때에도 앱은 종료되지 않은 채 같은 종류의 보고서를
+보냅니다. 이 보고서에는 셋 중 어느 것인지, 읽기가 어느 단계에서 멈췄는지와 오류의 종류, 읽지 못한 데이터의 크기, 저장 형식 버전, 해당하는
+작품의 수, Play 게임즈 백업이 켜져 있고 연결되어 있는지가 적힙니다. 데이터 자체는 담기지 않습니다: 사진, 픽셀 그림, 퍼즐, 이름, 골드 잔액,
+기록, Play 게임즈 계정 식별자는 보내지 않습니다. 개발자는 버그를 고치기 위해 Firebase 콘솔에서 이 보고서를 확인하며, Google은 자체
+<a href="https://policies.google.com/privacy">개인정보처리방침</a>에 따라 처리합니다. 보고서는 전송 중 암호화되며, Firebase는 충돌 데이터를
+90일 동안 보관한 뒤 삭제 절차를 시작합니다(<a href="https://firebase.google.com/support/privacy">Firebase 개인정보 안내</a>).</p>
 
 <h2>인터넷 권한</h2>
-<p>본 앱은 광고를 불러올 때와 Google Play 평가 창에만 인터넷 연결을 사용합니다. 퍼즐 풀기, 사진으로 퍼즐
-만들기, 저장은 모두 오프라인에서 동작합니다.</p>
+<p>본 앱은 광고를 불러올 때, Google Play 평가 창을 띄울 때, 충돌 보고서와 세션 정보를 보낼 때, 그리고 사용자가 켠 경우에만 Play 게임즈로
+진행 상황을 백업하고 복원할 때 인터넷 연결을 사용합니다. 퍼즐 풀기, 사진으로 퍼즐 만들기, 저장은 모두 오프라인에서 동작합니다.</p>
 
 <h2>아동</h2>
 <p>본 앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
 
 <h2>데이터 공유 및 판매</h2>
-<p>개발자는 서버를 운영하지 않고, 본 앱에서 데이터를 받지 않으며, 어떤 데이터도 판매하지 않습니다. 모바일 광고
-SDK는 사용자의 기기에서 Google로 데이터를 보내며, Google은 위에서 설명한 대로 자체 정책에 따라 이를 처리합니다.</p>
+<p>개발자는 서버를 운영하지 않으며, 어떤 데이터도 판매하지 않습니다. 위에 설명한 충돌 보고서 외에는 앱에서 데이터를 받지 않습니다. 모바일
+광고 SDK, Firebase Crashlytics와, Play 게임즈 백업을 켠 경우의 Play 게임즈 서비스 SDK는 사용자의 기기에서 Google로 데이터를 보내며, Google은
+위에서 설명한 대로 자체 정책에 따라 이를 처리합니다.</p>
 
 <h2>데이터 삭제</h2>
-<p>삭제할 계정은 없습니다. 사진 앨범의 작품은 앱에서 언제든지 삭제할 수 있습니다. 앱 데이터를 지우거나 앱을 제거하면
-본 앱의 모든 데이터가 기기에서 삭제됩니다. Android 백업에 데이터가 포함되었다면 그 사본은 사용자 본인의 Google
-계정에 있는 기기 백업의 일부입니다. Google 계정 대시보드에서 모든 데이터 삭제를 사용하면 이 앱의 데이터만이 아니라
-그 Google 계정의 모든 기기 백업과 WhatsApp 백업 데이터가 삭제됩니다
-(<a href="https://support.google.com/android/answer/2819582?hl=ko">Google 안내</a>). 단계별 방법:
-<a href="delete-data/">계정 및 데이터 삭제</a>.</p>
+<p>개발자가 삭제할 자체 계정은 없습니다. 사진 앨범의 작품은 앱에서 언제든지 삭제할 수 있습니다. Play 게임즈 백업을 켰다면 <em>설정</em>
+&rarr; <em>백업 지우고 끄기</em> &rarr; <em>모두 지우기</em>로, 백업이 있는 Play 게임즈 계정에 로그인한 상태에서 Play 게임즈의 사본과 기기의
+데이터를 함께 지울 수 있고, 앱 없이 Play 게임즈 프로필에서 사본을 지울 수도 있습니다. 앱 데이터를 지우거나 앱을 제거하면 본 앱의 모든
+데이터가 기기에서 삭제되지만, Play 게임즈의 사본은 지워지지 않습니다. Android 백업에 데이터가 포함되었다면 그 사본은 사용자 본인의 Google
+계정에 있는 기기 백업의 일부입니다. Google 계정 대시보드에서 모든 데이터 삭제를 사용하면 이 앱의 데이터만이 아니라 그 Google 계정의 모든
+기기 백업과 WhatsApp 백업 데이터가 삭제됩니다(<a href="https://support.google.com/android/answer/2819582?hl=ko">Google 안내</a>). 이미 보낸
+충돌 보고서는 위 "충돌 보고서"에 적은 대로 Firebase가 보관합니다. 단계별 방법: <a href="delete-data/">계정 및 데이터 삭제</a>.</p>
 
 <h2>방침의 변경</h2>
 <p>본 방침은 수시로 업데이트될 수 있습니다. 변경 사항은 이 페이지에 게시하며 "최종 수정일"을 함께 갱신합니다.</p>
