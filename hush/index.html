@@ -20,7 +20,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Hush &middot; Last updated: July 31, 2026</p>
+<p class="meta">Hush &middot; Last updated: December 23, 2026</p>
 
 <p>This Privacy Policy explains how the <strong>Hush</strong> app
 ("the app") handles information. The app is a silent vibration wake alarm provided as a
@@ -32,8 +32,10 @@ your alarms or settings</strong>. You create them on your device and they are st
 <p>There are two cases where that data leaves your device. In neither case does it come to
 us:</p>
 <ul>
-<li><strong>Your paired watch.</strong> If you use Hush on a Wear OS watch, your alarm list
-is sent to that watch through Google Play services so the watch can vibrate on time.</li>
+<li><strong>Your paired watch.</strong> If you use Hush on a Wear OS watch, your phone and watch exchange what they need to
+work together through Google Play services: your alarm list, the ring settings the watch uses (such as vibration strength and
+snooze length), snoozed and ended alarms, alarms you switch on or off on the watch, and the strength preview and shake test you
+start in Settings.</li>
 <li><strong>Android backup.</strong> If you have Android's backup turned on, your alarms and
 settings are included in the backup held in your own Google account, so they come back when
 you set up a new phone. You control that backup from your device's settings.</li>
@@ -41,11 +43,11 @@ you set up a new phone. You control that backup from your device's settings.</li
 
 <h2>Advertising</h2>
 <p>The app displays a banner advertisement and offers an optional rewarded ad (which you
-may choose to watch to unlock unlimited alarms) using <strong>Google AdMob</strong>. To
+may choose to watch to add more alarms for a limited time) using <strong>Google AdMob</strong>. To
 serve ads, Google's Mobile Ads SDK may collect and process certain data, such as device
 identifiers and approximate (non-precise) location, in accordance with Google's policies.
-This data is handled by Google, not by the developer of this app. Rewarded ads are entirely
-optional — the app is fully usable without ever watching one. Where required (for example in
+This data is handled by Google, not by the developer of this app. Rewarded ads are optional. Without watching one,
+the number of alarms you can add is limited, and every other feature works in full. Where required (for example in
 the European Economic Area and the UK), the app asks for your consent before any ads load.
 In that consent dialog, "use precise geolocation data" is offered as a separate choice. It is
 switched <strong>off</strong> by default and applies only if you turn it on yourself.</p>
@@ -56,14 +58,21 @@ Google's own privacy policy is available at
 
 <h2>Crash and diagnostic data</h2>
 <p>The app uses <strong>Firebase Crashlytics</strong> (a Google service) to collect
-anonymous crash reports when the app stops unexpectedly. It also sends a small, fixed set
-of anonymous diagnostic reports <em>while the app is running normally</em>, when a core
-function fails silently — for example when an alarm cannot be scheduled with the system,
-or when the motion sensor used for shake-to-dismiss stops delivering events. These are
-failures you would otherwise experience only as "the alarm did not ring," with nothing on
-screen to report.</p>
-<p>This helps us fix bugs and improve stability. The data is limited to technical details
-such as the type of failure, device model, and operating system version. It does not
+anonymous crash reports when the app stops unexpectedly. It also sends a small, fixed set of anonymous diagnostic reports <em>while the app is running normally</em>, from your phone and from
+your watch, when a core function fails silently:</p>
+<ul>
+<li>an alarm could not be scheduled with the system again,</li>
+<li>the record that lets an alarm ring could not be saved,</li>
+<li>the system refused to let the ringing start,</li>
+<li>the motion sensor used for shake-to-dismiss could not be started,</li>
+<li>that sensor started but delivered no events,</li>
+<li>a stored alarm was damaged and had to be left out,</li>
+<li>a change to your alarms or snoozes could not be saved.</li>
+</ul>
+<p>These are failures you would otherwise experience only as "the alarm did not ring," with nothing on screen to report.</p>
+<p>This helps us fix bugs and improve stability. The data is limited to technical details: the type and place of the failure, the
+number of alarms left out, the app version, device model and operating system version, and, when the system refused to let the ringing
+start, the battery-saving and notification settings that apply to the app. It does not
 include your alarm times, alarm names, or anything else you entered, and it is not used to
 identify you personally. It is handled by Google in accordance with its
 <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
@@ -103,7 +112,7 @@ with an updated "Last updated" date.</p>
 <hr>
 
 <h1>개인정보처리방침</h1>
-<p class="meta">Hush &middot; 최종 수정일: 2026년 7월 31일</p>
+<p class="meta">Hush &middot; 최종 수정일: 2026년 12월 23일</p>
 
 <p>본 개인정보처리방침은 <strong>Hush</strong> 앱("본 앱")이 정보를 어떻게 처리하는지
 설명합니다. 본 앱은 안드로이드 휴대폰 및 Wear OS 워치용 무음 진동 기상 알람으로, 무료 광고
@@ -114,8 +123,9 @@ with an updated "Last updated" date.</p>
 알람과 설정은 사용자가 기기에서 만들고 기기에 저장됩니다.</p>
 <p>이 데이터가 기기를 떠나는 경우는 두 가지이며, 어느 쪽도 개발자에게 오지 않습니다.</p>
 <ul>
-<li><strong>페어링된 워치.</strong> Wear OS 워치에서 Hush를 사용하면 워치가 제시간에 진동할 수 있도록
-알람 목록이 Google Play 서비스를 통해 그 워치로 전송됩니다.</li>
+<li><strong>페어링된 워치.</strong> Wear OS 워치에서 Hush를 사용하면 휴대폰과 워치가 함께 동작하는 데 필요한 내용을 Google Play
+서비스를 통해 주고받습니다. 알람 목록, 워치가 사용하는 울림 설정(진동 세기, 다시 울림 간격 등), 다시 울리도록 미루거나 끝낸 알람,
+워치에서 켜거나 끈 알람, 설정에서 실행한 세기 미리보기와 흔들기 시험이 여기에 해당합니다.</li>
 <li><strong>Android 백업.</strong> Android 백업을 켜 두었다면 알람과 설정이 사용자 본인의 Google
 계정에 보관되는 백업에 포함되어, 새 휴대폰을 설정할 때 그대로 돌아옵니다. 이 백업은 기기 설정에서
 사용자가 직접 관리합니다.</li>
@@ -123,10 +133,10 @@ with an updated "Last updated" date.</p>
 
 <h2>광고</h2>
 <p>본 앱은 <strong>Google AdMob</strong>을 사용하여 배너 광고를 표시하며, 선택적으로 보상형 광고를
-제공합니다(원하는 경우 시청하여 알람을 무제한으로 해제할 수 있음). 광고 제공을 위해 Google 모바일
+제공합니다(원하는 경우 시청하면 일정 기간 동안 알람을 더 추가할 수 있음). 광고 제공을 위해 Google 모바일
 광고 SDK는 Google 정책에 따라 기기 식별자, 대략적인(정밀하지 않은) 위치 등 일부 데이터를 수집·처리할
-수 있습니다. 이 데이터는 본 앱 개발자가 아니라 Google이 처리합니다. 보상형 광고는 전적으로 선택
-사항이며, 시청하지 않아도 앱의 모든 기능을 사용할 수 있습니다. 필요한 지역(예: 유럽 경제 지역 및
+수 있습니다. 이 데이터는 본 앱 개발자가 아니라 Google이 처리합니다. 보상형 광고는 선택 사항입니다.
+시청하지 않으면 추가할 수 있는 알람 수가 제한되지만, 다른 기능은 모두 사용할 수 있습니다. 필요한 지역(예: 유럽 경제 지역 및
 영국)에서는 광고를 불러오기 전에 사용자의 동의를 먼저 요청합니다. 이 동의 창에는 "정밀 위치정보 사용"이
 별도 항목으로 제시되며, 이 항목은 기본적으로 <strong>꺼져 있고</strong> 사용자가 직접 켰을 때만 적용됩니다.</p>
 <p>Google의 데이터 사용 방식은
@@ -136,12 +146,22 @@ with an updated "Last updated" date.</p>
 
 <h2>충돌 및 진단 데이터</h2>
 <p>본 앱은 <strong>Firebase Crashlytics</strong>(Google 서비스)를 사용하여 앱이 예기치 않게 종료될 때
-익명의 충돌 보고서를 수집합니다. 또한 <em>앱이 정상적으로 실행되는 중에도</em> 핵심 기능이 조용히
-실패하면 정해진 소수의 익명 진단 보고서를 전송합니다. 예를 들어 알람을 시스템에 예약하지 못했거나,
-흔들어 끄기에 쓰는 동작 센서가 이벤트를 전달하지 않게 된 경우입니다. 화면에 아무것도 나타나지 않아
-사용자에게는 "알람이 그냥 안 울렸다"로만 남는 실패들입니다.</p>
-<p>이는 버그 수정과 안정성 개선에 사용됩니다. 수집되는 데이터는 실패 유형, 기기 모델, 운영체제 버전
-등 기술적 정보로 한정되고, 알람 시각·알람 이름 등 사용자가 입력한 내용은 포함하지 않으며, 사용자
+익명의 충돌 보고서를 수집합니다. 또한 <em>앱이 정상적으로 실행되는 중에도</em> 핵심 기능이 조용히 실패하면 휴대폰과 워치에서 정해진 소수의 익명 진단 보고서를
+전송합니다. 보고하는 실패는 다음과 같습니다.</p>
+<ul>
+<li>알람을 시스템에 다시 예약하지 못한 경우</li>
+<li>알람을 울리는 데 필요한 기록을 저장하지 못한 경우</li>
+<li>시스템이 울림의 시작을 거부한 경우</li>
+<li>흔들어 끄기에 쓰는 동작 센서를 시작하지 못한 경우</li>
+<li>그 센서가 시작되었지만 이벤트를 전달하지 않은 경우</li>
+<li>저장된 알람이 손상되어 목록에서 제외한 경우</li>
+<li>알람이나 다시 울림의 변경 내용을 저장하지 못한 경우</li>
+</ul>
+<p>화면에 아무것도 나타나지 않아 사용자에게는 "알람이 그냥 안 울렸다"로만 남는 실패들입니다.</p>
+<p>이는 버그 수정과 안정성 개선에 사용됩니다. 수집되는 데이터는 기술적 정보로 한정됩니다. 실패의 유형과 발생 위치, 제외된 알람의
+개수, 앱 버전, 기기 모델, 운영체제 버전이 포함되며, 시스템이 울림의 시작을 거부한 경우에는 앱에 적용된 배터리 절약 설정과 알림
+설정도 포함됩니다.
+알람 시각·알람 이름 등 사용자가 입력한 내용은 포함되지 않으며, 사용자
 개인을 식별하는 데 사용되지 않습니다. 해당 데이터는 Google의
 <a href="https://policies.google.com/privacy">개인정보처리방침</a>에 따라 Google이 처리합니다.</p>
 
